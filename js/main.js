@@ -128,14 +128,14 @@ const handleSubmitForm = (e) => {
   let subject = document.getElementById("subject").value;
   let message = document.getElementById("message").value;
   let errorMessage = "";
-  let myEmail = "raja.chauhan2797@gmail.com";
+  let myEmail = "raja.chauhan271997@gmail.com";
 
   if (!name) {
     errorMessage = "Please enter your name";
   } else if (!email) {
     errorMessage = "Please enter an email address";
   } else if (!subject) {
-    errorMessage = "Please enter the subjet of email";
+    errorMessage = "Please enter the subject of email";
   } else if (!message) {
     errorMessage = "Please enter message in the mail body";
   } else {
